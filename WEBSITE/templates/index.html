@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel | Portafolio</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        SC
+    </div>
+
+    <nav>
+
+        <a href="/">Inicio</a>
+        <a href="/proyectos">Proyectos</a>
+        <a href="/certificaciones">Certificaciones</a>
+        <a href="/contacto">Contacto</a>
+
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <p class="titulo">
+            CYBERSECURITY PORTFOLIO
+        </p>
+
+        <h1>Samuel</h1>
+
+        <h2>
+            Estudiante de Ingeniería en Ciberseguridad
+        </h2>
+
+        <p class="descripcion">
+
+            Apasionado por el desarrollo de software,
+            redes, Linux y ciberseguridad.
+
+            Actualmente desarrollo proyectos personales
+            y trabajo como freelancer.
+
+        </p>
+
+        <div class="botones">
+
+            <a href="/proyectos" class="btn">
+                Ver proyectos
+            </a>
+
+            <a href="/certificaciones" class="btn2">
+                Certificaciones
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-img">
+
+        <img src="{{ url_for('static', filename='img/perfil.png') }}" alt="Perfil">
+
+    </div>
+
+</section>
+
+<section class="sobre">
+
+    <h2>Sobre mí</h2>
+
+    <p>
+
+        Soy estudiante de Ingeniería en Ciberseguridad con interés en
+        desarrollo de software, administración de sistemas Linux,
+        redes Cisco y seguridad informática.
+
+    </p>
+
+</section>
+
+<section class="habilidades">
+
+    <h2>Tecnologías</h2>
+
+    <div class="cards">
+
+        <div class="card">Python</div>
+
+        <div class="card">Java</div>
+
+        <div class="card">Linux</div>
+
+        <div class="card">HTML</div>
+
+        <div class="card">CSS</div>
+
+        <div class="card">MySQL</div>
+
+        <div class="card">Cisco</div>
+
+        <div class="card">Networking</div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    © 2026 Samuel | Cybersecurity Portfolio
+
+</footer>
+
+</body>
+</html>

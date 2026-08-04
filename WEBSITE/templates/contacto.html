@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contacto</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+
+SC
+
+</div>
+
+<nav>
+
+<a href="/">Inicio</a>
+
+<a href="/proyectos">Proyectos</a>
+
+<a href="/certificaciones">Certificaciones</a>
+
+<a href="/contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="pagina">
+
+<h1>Contacto</h1>
+
+<div class="card">
+
+<h2>Correo</h2>
+
+<p>samuel@email.com</p>
+
+</div>
+
+<div class="card">
+
+<h2>GitHub</h2>
+
+<p>github.com/tuusuario</p>
+
+</div>
+
+<div class="card">
+
+<h2>LinkedIn</h2>
+
+<p>linkedin.com/in/tuusuario</p>
+
+</div>
+
+<div class="card">
+
+<h2>Currículum</h2>
+
+<a class="btn" href="{{ url_for('static', filename='cv/CV.pdf') }}" target="_blank">
+
+Descargar CV
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Samuel | Cybersecurity Portfolio
+
+</footer>
+
+</body>
+</html>
